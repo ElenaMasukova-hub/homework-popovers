@@ -1,4 +1,4 @@
-import '../css/style.css';
+require('../css/style.css');
 
 class Popover {
   constructor(element) {
